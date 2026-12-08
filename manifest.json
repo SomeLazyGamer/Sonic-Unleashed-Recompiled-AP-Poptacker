@@ -1,7 +1,7 @@
 {"name": "Sonic Unleashed Archipelago",
   "game_name": "Sonic Unleashed",
   "package_version": "1.0.0",
-  "package_uid": "SWA_Tracker_SLG",
+  "package_uid": "SUR_Tracker_SLG",
   "author": "SomeLazyGamer",
   "min_poptracker_version": "0.25.9",
   "target_poptracker_version": "0.32.0",
