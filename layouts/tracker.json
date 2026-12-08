@@ -1,0 +1,141 @@
+{
+  "tracker_horizontal": {
+    "type": "container",
+    "background": "#001400",
+    "content": {
+      "type": "dock",
+      "dropshadow": true,
+      "content": [
+        {
+          "type": "dock",
+          "dock": "bottom",
+          "content": [
+            {
+              "type": "group",
+              "header": "Hub & Currency Access",
+              "dock": "left",
+              "content": {
+                "type": "layout",
+                "key": "items_grid"
+              }
+            },
+            {
+              "type": "group",
+              "header": "Act Items",
+              "dock": "left",
+              "content": {
+                "type": "layout",
+                "key": "stage_grid"
+              }
+            },
+            {
+              "type": "group",
+              "header": "Shoe Upgrades",
+              "dock": "left",
+              "content": {
+                "type": "layout",
+                "key": "shoes_grid"
+              }
+            },
+            {
+              "type": "group",
+              "header": "Chaos Emeralds",
+              "dock": "left",
+              "content": {
+                "type": "layout",
+                "key": "emerald_grid"
+              }
+            },
+            {
+              "type": "group",
+              "header": "Medals",
+              "dock": "left",
+              "content": {
+                "type": "layout",
+                "key": "medals_grid"
+              }
+            }
+          ]
+        },
+				{
+					"type": "dock",
+					"content": {
+						"type": "tabbed",
+						"tabs": [
+							{
+								"title": "Directory",
+								"content": {
+									"type": "layout",
+									"key": "checks"
+								}
+							},
+							{
+								"title": "Apotos",
+								"content": {
+									"type": "layout",
+									"key": "Apotos"
+								}
+							},
+							{
+								"title": "Mazuri",
+								"content": {
+									"type": "layout",
+									"key": "Mazuri"
+								}
+							},
+							{
+								"title": "Spagonia",
+								"content": {
+									"type": "layout",
+									"key": "Spagonia"
+								}
+							},
+							{
+								"title": "Holoska",
+								"content": {
+									"type": "layout",
+									"key": "Holoska"
+								}
+							},
+							{
+								"title": "Chun-Nan",
+								"content": {
+									"type": "layout",
+									"key": "Chun-Nan"
+								}
+							},
+							{
+								"title": "Shamar",
+								"content": {
+									"type": "layout",
+									"key": "Shamar"
+								}
+							},
+							{
+								"title": "Empire City",
+								"content": {
+									"type": "layout",
+									"key": "Empire City"
+								}
+							},
+							{
+								"title": "Adabat",
+								"content": {
+									"type": "layout",
+									"key": "Adabat"
+								}
+							},
+							{
+								"title": "Eggmanland",
+								"content": {
+									"type": "layout",
+									"key": "Eggmanland"
+								}
+							}
+						]
+					}
+				}
+      ]
+    }
+  }
+}

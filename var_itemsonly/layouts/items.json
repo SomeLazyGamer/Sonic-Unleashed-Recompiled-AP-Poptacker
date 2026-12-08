@@ -1,0 +1,76 @@
+{
+  "items_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "6, 2",
+            "h_alignment": "left",
+            "item_size": "56",
+            "rows": [
+              [
+                "Apotos",
+                "Mazuri",
+                "Spagonia"
+              ],
+              [
+                "Holoska",
+                "ChunNan",
+                "Shamar"
+              ],
+              [
+                "Empire",
+                "Adabat",
+                "Eggmanland"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "broadcast_items_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "6, 2",
+            "h_alignment": "left",
+            "item_size": "56",
+            "rows": [
+              [
+                "Apotos",
+                "Mazuri",
+                "Spagonia"
+              ],
+              [
+                "Holoska",
+                "ChunNan",
+                "Shamar"
+              ],
+              [
+                "Empire",
+                "Adabat",
+                "Eggmanland"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

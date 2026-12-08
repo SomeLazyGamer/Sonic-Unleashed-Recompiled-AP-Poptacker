@@ -1,0 +1,23 @@
+{
+	"Apotos": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Apotos Town",
+				"content": {
+					"type": "map",
+					"maps": ["Apotos Day Hub",
+							"Apotos Night Hub"]
+				}
+			},
+			{
+				"title": "Windmile Isle Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Apotos Day Entrance Field",
+							"Apotos Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

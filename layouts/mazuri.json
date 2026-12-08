@@ -1,0 +1,23 @@
+{
+	"Mazuri": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Mazuri Town",
+				"content": {
+					"type": "map",
+					"maps": ["Mazuri Day Hub",
+							"Mazuri Night Hub"]
+				}
+			},
+			{
+				"title": "Savannah Citadel Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Mazuri Day Entrance Field",
+							"Mazuri Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

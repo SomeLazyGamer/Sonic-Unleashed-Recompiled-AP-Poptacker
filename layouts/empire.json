@@ -1,0 +1,23 @@
+{
+	"Empire City": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Empire City Town",
+				"content": {
+					"type": "map",
+					"maps": ["Empire City Day Hub",
+							"Empire City Night Hub"]
+				}
+			},
+			{
+				"title": "Skyscraper Scamper Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Empire City Day Entrance Field",
+							"Empire City Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

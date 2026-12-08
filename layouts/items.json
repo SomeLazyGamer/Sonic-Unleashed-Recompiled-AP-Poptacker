@@ -1,0 +1,100 @@
+{
+  "items_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "6, 2",
+            "h_alignment": "left",
+            "item_size": "36",
+            "rows": [
+              [
+                "Apotos",
+                "Mazuri",
+                "Spagonia",
+                "ApotosCur",
+                "MazuriCur",
+                "SpagoniaCur"
+              ],
+              [
+                "Holoska",
+                "ChunNan",
+                "Shamar",
+                "HoloskaCur",
+                "ChunNanCur",
+                "ShamarCur"
+              ],
+              [
+                "Empire",
+                "Adabat",
+                "Eggmanland",
+                "EmpireCur",
+                "AdabatCur",
+                "EggmanlandCur"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "broadcast_items_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "6, 2",
+            "h_alignment": "left",
+            "item_size": "35",
+            "rows": [
+              [
+                "Apotos",
+                "Mazuri",
+                "Spagonia"
+              ],
+              [
+                "Holoska",
+                "ChunNan",
+                "Shamar"
+              ],
+              [
+                "Empire",
+                "Adabat",
+                "Eggmanland"
+              ],
+              [
+                "ApotosCur",
+                "MazuriCur",
+                "SpagoniaCur"
+              ],
+              [
+                "HoloskaCur",
+                "ChunNanCur",
+                "ShamarCur"
+              ],
+              [
+                "EmpireCur",
+                "AdabatCur",
+                "EggmanlandCur"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

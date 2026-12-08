@@ -1,0 +1,23 @@
+{
+	"Holoska": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Holoska Town",
+				"content": {
+					"type": "map",
+					"maps": ["Holoska Day Hub",
+							"Holoska Night Hub"]
+				}
+			},
+			{
+				"title": "Cool Edge Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Holoska Day Entrance Field",
+							"Holoska Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

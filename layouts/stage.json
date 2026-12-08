@@ -1,0 +1,148 @@
+{
+  "stage_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "2, 2",
+            "h_alignment": "center",
+            "item_size": "35",
+            "rows": [
+              [
+                "WID1",
+                "WID2",
+                "WID3",
+                "WIN1",
+                "WIN2",
+                "SCD1",
+                "SCD2",
+                "SCD3",
+                "SCN1",
+                "SCN2",
+                "SCB",
+                "RRD1",
+                "RRD2",
+                "RRD3"
+              ],
+              [
+                "RRN1",
+                "RRB",
+                "CED1",
+                "CED2",
+                "CEN1",
+                "CEB",
+                "DRD1",
+                "DRD2",
+                "DRD3",
+                "DRN1",
+                "DRN2",
+                "DRB",
+                "ASD1",
+                "ASD2"
+              ],
+              [
+                "ASN1",
+                "ASB",
+                "SSD1",
+                "SSD2",
+                "SSN1",
+                "JJD1",
+                "JJD2",
+                "JJD3",
+                "JJN1",
+                "JJN2",
+                "JJB",
+                "EGGB",
+                "EGGN",
+                "EGGD"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "broadcast_stage_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "6, 2",
+            "h_alignment": "center",
+            "item_size": "56",
+            "rows": [
+              [
+                "WID1",
+                "WID2",
+                "WID3",
+                "WIN1",
+                "WIN2",
+                "SCD1",
+                "SCD2"
+              ],
+              [
+                "SCD3",
+                "SCN1",
+                "SCN2",
+                "SCB",
+                "RRD1",
+                "RRD2",
+                "RRD3"
+              ],
+              [
+                "RRN1",
+                "RRB",
+                "CED1",
+                "CED2",
+                "CEN1",
+                "CEB",
+                "DRD1"
+              ],
+              [
+                "DRD2",
+                "DRD3",
+                "DRN1",
+                "DRN2",
+                "DRB",
+                "ASD1",
+                "ASD2"
+              ],
+              [
+                "ASN1",
+                "ASB",
+                "SSD1",
+                "SSD2",
+                "SSN1",
+                "JJD1",
+                "JJD2"
+              ],
+              [
+                "JJD3",
+                "JJN1",
+                "JJN2",
+                "JJB",
+                "EGGB",
+                "EGGN",
+                "EGGD"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

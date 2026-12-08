@@ -1,0 +1,23 @@
+{
+	"Spagonia": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Spagonia Town",
+				"content": {
+					"type": "map",
+					"maps": ["Spagonia Day Hub",
+							"Spagonia Night Hub"]
+				}
+			},
+			{
+				"title": "Rooftop Run Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Spagonia Day Entrance Field",
+							"Spagonia Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

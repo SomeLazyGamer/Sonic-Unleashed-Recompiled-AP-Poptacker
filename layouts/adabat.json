@@ -1,0 +1,23 @@
+{
+	"Adabat": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Adabat Town",
+				"content": {
+					"type": "map",
+					"maps": ["Adabat Day Hub",
+							"Adabat Night Hub"]
+				}
+			},
+			{
+				"title": "Jungle Joyride Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Adabat Day Entrance Field",
+							"Adabat Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

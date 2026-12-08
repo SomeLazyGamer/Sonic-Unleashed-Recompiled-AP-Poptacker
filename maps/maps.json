@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Directory",
+    "location_size": 24,
+    "location_border_thickness": 3,
+    "img": "images/maps/worldmap.png"
+  },
+  {
+    "name": "Missions",
+    "location_size": 15,
+    "location_border_thickness": 2,
+    "img": "images/maps/missions.png"
+  },
+  {
+    "name": "Apotos Day Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/ApotosDTown.jpg"
+  },
+  {
+    "name": "Apotos Night Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/ApotosNTown.jpg"
+  },
+  {
+    "name": "Apotos Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/ApotosDHub.png"
+  },
+  {
+    "name": "Apotos Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/ApotosNHub.png"
+  },
+  {
+    "name": "Mazuri Day Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/MazuriDTown.jpg"
+  },
+  {
+    "name": "Mazuri Night Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/MazuriNTown.jpg"
+  },
+  {
+    "name": "Mazuri Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/MazuriDHub.png"
+  },
+  {
+    "name": "Mazuri Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/MazuriNHub.png"
+  },
+  {
+    "name": "Spagonia Day Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/SpagDTown.jpg"
+  },
+  {
+    "name": "Spagonia Night Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/SpagNTown.jpg"
+  },
+  {
+    "name": "Spagonia Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/SpagDHub.png"
+  },
+  {
+    "name": "Spagonia Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/SpagNHub.png"
+  },
+  {
+    "name": "Holoska Day Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/HoloDTown.jpg"
+  },
+  {
+    "name": "Holoska Night Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/HoloNTown.jpg"
+  },
+  {
+    "name": "Holoska Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/HoloDHub.png"
+  },
+  {
+    "name": "Holoska Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/HoloNHub.png"
+  },
+  {
+    "name": "Chun-Nan Day Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/ChunDTown.jpg"
+  },
+  {
+    "name": "Chun-Nan Night Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/ChunNTown.jpg"
+  },
+  {
+    "name": "Chun-Nan Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/ChunDHub.png"
+  },
+  {
+    "name": "Chun-Nan Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/ChunNHub.png"
+  },
+  {
+    "name": "Shamar Day Hub",
+    "location_size": 30,
+    "location_border_thickness": 3,
+    "img": "images/maps/ShamDTown.jpg"
+  },
+  {
+    "name": "Shamar Night Hub",
+    "location_size": 30,
+    "location_border_thickness": 3,
+    "img": "images/maps/ShamNTown.jpg"
+  },
+  {
+    "name": "Shamar Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/ShamDHub.png"
+  },
+  {
+    "name": "Shamar Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/ShamNHub.png"
+  },
+  {
+    "name": "Empire City Day Hub",
+    "location_size": 30,
+    "location_border_thickness": 3,
+    "img": "images/maps/EmpDTown.jpg"
+  },
+  {
+    "name": "Empire City Night Hub",
+    "location_size": 30,
+    "location_border_thickness": 3,
+    "img": "images/maps/EmpNTown.jpg"
+  },
+  {
+    "name": "Empire City Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/EmpDHub.png"
+  },
+  {
+    "name": "Empire City Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/EmpNHub.png"
+  },
+  {
+    "name": "Adabat Day Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/AdaDTown.jpg"
+  },
+  {
+    "name": "Adabat Night Hub",
+    "location_size": 40,
+    "location_border_thickness": 3,
+    "img": "images/maps/AdaNTown.jpg"
+  },
+  {
+    "name": "Adabat Day Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/AdaDHub.png"
+  },
+  {
+    "name": "Adabat Night Entrance Field",
+    "location_size": 24,
+    "location_border_thickness": 2,
+    "img": "images/maps/AdaNHub.png"
+  },
+  {
+    "name": "Eggmanland",
+    "location_size": 20,
+    "location_border_thickness": 2,
+    "img": "images/maps/EggTown.jpg"
+  }
+]

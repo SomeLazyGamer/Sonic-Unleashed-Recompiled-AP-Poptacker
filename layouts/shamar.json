@@ -1,0 +1,23 @@
+{
+	"Shamar": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Shamar Town",
+				"content": {
+					"type": "map",
+					"maps": ["Shamar Day Hub",
+							"Shamar Night Hub"]
+				}
+			},
+			{
+				"title": "Arid Sands Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Shamar Day Entrance Field",
+							"Shamar Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

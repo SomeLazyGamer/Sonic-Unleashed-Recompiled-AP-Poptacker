@@ -1,0 +1,23 @@
+{
+	"Chun-Nan": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Chun-Nan Town",
+				"content": {
+					"type": "map",
+					"maps": ["Chun-Nan Day Hub",
+							"Chun-Nan Night Hub"]
+				}
+			},
+			{
+				"title": "Dragon Road Entrance Field",
+				"content": {
+					"type": "map",
+					"maps": ["Chun-Nan Day Entrance Field",
+							"Chun-Nan Night Entrance Field"]
+				}
+			}
+		]
+	}
+}

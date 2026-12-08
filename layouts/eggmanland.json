@@ -1,0 +1,14 @@
+{
+	"Eggmanland": {
+		"type": "tabbed",
+		"tabs": [
+			{
+				"title": "Eggmanland",
+				"content": {
+					"type": "map",
+					"maps": ["Eggmanland"]
+				}
+			}
+		]
+	}
+}

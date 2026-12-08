@@ -1,0 +1,2325 @@
+[
+  {
+    "name": "Apotos Access",
+    "type": "toggle",
+    "img": "images/items/Apotos.png",
+    "codes": "Apotos"
+  },
+  {
+    "name": "Maruzi Access",
+    "type": "toggle",
+    "img": "images/items/Mazuri.png",
+    "codes": "Mazuri"
+  },
+  {
+    "name": "Spagonia Access",
+    "type": "toggle",
+    "img": "images/items/Spagonia.png",
+    "codes": "Spagonia"
+  },
+  {
+    "name": "Holoska Access",
+    "type": "toggle",
+    "img": "images/items/Holoska.png",
+    "codes": "Holoska"
+  },
+  {
+    "name": "Chun-nan Access",
+    "type": "toggle",
+    "img": "images/items/ChunNan.png",
+    "codes": "ChunNan"
+  },
+  {
+    "name": "Shamar Access",
+    "type": "toggle",
+    "img": "images/items/Shamar.png",
+    "codes": "Shamar"
+  },
+  {
+    "name": "Empire City Access",
+    "type": "toggle",
+    "img": "images/items/Empire.png",
+    "codes": "Empire"
+  },
+  {
+    "name": "Adabat Access",
+    "type": "toggle",
+    "img": "images/items/Adabat.png",
+    "codes": "Adabat"
+  },
+  {
+    "name": "Eggmanland Access",
+    "type": "toggle",
+    "img": "images/items/EggmanLand.png",
+    "codes": "Eggmanland"
+  },
+  {
+    "name": "Apotos Currency",
+    "type": "toggle",
+    "img": "images/items/ApotosCur.png",
+    "codes": "ApotosCur"
+  },
+  {
+    "name": "Maruzi Currency",
+    "type": "toggle",
+    "img": "images/items/MazuriCur.png",
+    "codes": "MazuriCur"
+  },
+  {
+    "name": "Spagonia Currency",
+    "type": "toggle",
+    "img": "images/items/SpagoniaCur.png",
+    "codes": "SpagoniaCur"
+  },
+  {
+    "name": "Holoska Currency",
+    "type": "toggle",
+    "img": "images/items/HoloskaCur.png",
+    "codes": "HoloskaCur"
+  },
+  {
+    "name": "Chun-nan Currency",
+    "type": "toggle",
+    "img": "images/items/ChunNanCur.png",
+    "codes": "ChunNanCur"
+  },
+  {
+    "name": "Shamar Currency",
+    "type": "toggle",
+    "img": "images/items/ShamarCur.png",
+    "codes": "ShamarCur"
+  },
+  {
+    "name": "Empire City Currency",
+    "type": "toggle",
+    "img": "images/items/EmpireCur.png",
+    "codes": "EmpireCur"
+  },
+  {
+    "name": "Adabat Currency",
+    "type": "toggle",
+    "img": "images/items/AdabatCur.png",
+    "codes": "AdabatCur"
+  },
+  {
+    "name": "Eggmanland Currency",
+    "type": "toggle",
+    "img": "images/items/EggmanLandCur.png",
+    "codes": "EggmanlandCur"
+  },
+  {
+    "name": "Green Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em1.png",
+    "codes": "em1"
+  },
+  {
+    "name": "Red Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em2.png",
+    "codes": "em2"
+  },
+  {
+    "name": "Blue Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em3.png",
+    "codes": "em3"
+  },
+  {
+    "name": "Cyan Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em4.png",
+    "codes": "em4"
+  },
+  {
+    "name": "Yellow Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em5.png",
+    "codes": "em5"
+  },
+  {
+    "name": "Purple Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em6.png",
+    "codes": "em6"
+  },
+  {
+    "name": "White Chaos Emerald",
+    "type": "toggle",
+    "img": "images/items/em7.png",
+    "codes": "em7"
+  },
+  {
+    "name": "Stomping Shoes",
+    "type": "toggle",
+    "img": "images/items/Stomp.png",
+    "codes": "Stomp"
+  },
+  {
+    "name": "Wall Jump Shoes",
+    "type": "toggle",
+    "img": "images/items/Spring.png",
+    "codes": "Wall"
+  },
+  {
+    "name": "Air Boost Shoes",
+    "type": "toggle",
+    "img": "images/items/AirBoost.png",
+    "codes": "Boost"
+  },
+  {
+    "name": "Light Dash Shoes",
+    "type": "toggle",
+    "img": "images/items/Dash.png",
+    "codes": "Dash"
+  },
+  {
+    "name": "Sun Medals",
+    "type": "consumable",
+    "img": "images/items/sun.png",
+    "codes": "SunMed",
+	  "max_quantity": 200
+  },
+  {
+    "name": "Moon Medals",
+    "type": "consumable",
+    "img": "images/items/moon.png",
+    "codes": "MoonMed",
+	  "max_quantity": 200
+  },
+  {
+    "name": "Progressive Sun Levels",
+    "type": "progressive",
+    "allow_disabled": false,
+    "stages": [
+      {
+        "img": "images/items/Sunlevel1.png",
+        "codes": "SunLevel,SunLvl1"
+      },
+      {
+        "img": "images/items/Sunlevel2.png",
+        "codes": "SunLevel,SunLvl2"
+      },
+      {
+        "img": "images/items/Sunlevel3.png",
+        "codes": "SunLevel,SunLvl3"
+      },
+      {
+        "img": "images/items/Sunlevel4.png",
+        "codes": "SunLevel,SunLvl4"
+      },
+      {
+        "img": "images/items/Sunlevel5.png",
+        "codes": "SunLevel,SunLvl5"
+      },
+      {
+        "img": "images/items/Sunlevel6.png",
+        "codes": "SunLevel,SunLvl6"
+      },
+      {
+        "img": "images/items/Sunlevel7.png",
+        "codes": "SunLevel,SunLvl7"
+      }
+    ]
+  },
+  {
+    "name": "Progressive Moon Levels",
+    "type": "progressive",
+    "allow_disabled": false,
+    "stages": [
+      {
+        "img": "images/items/moonlevel1.png",
+        "codes": "MoonLevel,MoonLvl1"
+      },
+      {
+        "img": "images/items/moonlevel2.png",
+        "codes": "MoonLevel,MoonLvl2"
+      },
+      {
+        "img": "images/items/moonlevel3.png",
+        "codes": "MoonLevel,MoonLvl3"
+      },
+      {
+        "img": "images/items/moonlevel4.png",
+        "codes": "MoonLevel,MoonLvl4"
+      },
+      {
+        "img": "images/items/moonlevel5.png",
+        "codes": "MoonLevel,MoonLvl5"
+      },
+      {
+        "img": "images/items/moonlevel6.png",
+        "codes": "MoonLevel,MoonLvl6"
+      },
+      {
+        "img": "images/items/moonlevel7.png",
+        "codes": "MoonLevel,MoonLvl7"
+      }
+    ]
+  },
+  {
+    "name": "Windmill Isle Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/WID.png",
+    "codes": "WID1"
+  },
+  {
+    "name": "Windmill Isle Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/WID.png",
+    "codes": "WID2"
+  },
+  {
+    "name": "Windmill Isle Day Act 3",
+    "type": "toggle",
+    "img": "images/stages/WID.png",
+    "codes": "WID3"
+  },
+  {
+    "name": "Windmill Isle Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/WIN.png",
+    "codes": "WIN1"
+  },
+  {
+    "name": "Windmill Isle Night Act 2",
+    "type": "toggle",
+    "img": "images/stages/WIN.png",
+    "codes": "WIN2"
+  },
+  {
+    "name": "Savannah Citadel Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/SCD.png",
+    "codes": "SCD1"
+  },
+  {
+    "name": "Savannah Citadel Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/SCD.png",
+    "codes": "SCD2"
+  },
+  {
+    "name": "Savannah Citadel Day Act 3",
+    "type": "toggle",
+    "img": "images/stages/SCD.png",
+    "codes": "SCD3"
+  },
+  {
+    "name": "Savannah Citadel Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/SCN.png",
+    "codes": "SCN1"
+  },
+  {
+    "name": "Savannah Citadel Night Act 2",
+    "type": "toggle",
+    "img": "images/stages/SCN.png",
+    "codes": "SCN2"
+  },
+  {
+    "name": "Egg Beetle",
+    "type": "toggle",
+    "img": "images/stages/SCD.png",
+    "codes": "SCB"
+  },
+  {
+    "name": "Rooftop Run Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/RRD.png",
+    "codes": "RRD1"
+  },
+  {
+    "name": "Rooftop Run Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/RRD.png",
+    "codes": "RRD2"
+  },
+  {
+    "name": "Rooftop Run Day Act 3",
+    "type": "toggle",
+    "img": "images/stages/RRD.png",
+    "codes": "RRD3"
+  },
+  {
+    "name": "Rooftop Run Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/RRN.png",
+    "codes": "RRN1"
+  },
+  {
+    "name": "Egg Devil Ray",
+    "type": "toggle",
+    "img": "images/stages/RRD.png",
+    "codes": "RRB"
+  },
+  {
+    "name": "Cool Edge Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/CED.png",
+    "codes": "CED1"
+  },
+  {
+    "name": "Cool Edge Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/CED.png",
+    "codes": "CED2"
+  },
+  {
+    "name": "Cool Edge Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/CEN.png",
+    "codes": "CEN1"
+  },
+  {
+    "name": "Dark Moray",
+    "type": "toggle",
+    "img": "images/stages/CEN.png",
+    "codes": "CEB"
+  },
+  {
+    "name": "Dragon Road Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/DRD.png",
+    "codes": "DRD1"
+  },
+  {
+    "name": "Dragon Road Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/DRD.png",
+    "codes": "DRD2"
+  },
+  {
+    "name": "Dragon Road Day Act 3",
+    "type": "toggle",
+    "img": "images/stages/DRD.png",
+    "codes": "DRD3"
+  },
+  {
+    "name": "Dragon Road Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/DRN.png",
+    "codes": "DRN1"
+  },
+  {
+    "name": "Dragon Road Night Act 2",
+    "type": "toggle",
+    "img": "images/stages/DRN.png",
+    "codes": "DRN2"
+  },
+  {
+    "name": "Dark Gaia Phoenix",
+    "type": "toggle",
+    "img": "images/stages/DRN.png",
+    "codes": "DRB"
+  },
+  {
+    "name": "Arid Sands Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/ASD.png",
+    "codes": "ASD1"
+  },
+  {
+    "name": "Arid Sands Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/ASD.png",
+    "codes": "ASD2"
+  },
+  {
+    "name": "Arid Sands Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/ASN.png",
+    "codes": "ASN1"
+  },
+  {
+    "name": "Dark Guardian",
+    "type": "toggle",
+    "img": "images/stages/ASN.png",
+    "codes": "ASB"
+  },
+  {
+    "name": "Skyscraper Scamper Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/SSD.png",
+    "codes": "SSD1"
+  },
+  {
+    "name": "Skyscraper Scamper Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/SSD.png",
+    "codes": "SSD2"
+  },
+  {
+    "name": "Skyscraper Scamper Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/SSN.png",
+    "codes": "SSN1"
+  },
+  {
+    "name": "Jungle Joyride Day Act 1",
+    "type": "toggle",
+    "img": "images/stages/JJD.png",
+    "codes": "JJD1"
+  },
+  {
+    "name": "Jungle Joyride Day Act 2",
+    "type": "toggle",
+    "img": "images/stages/JJD.png",
+    "codes": "JJD2"
+  },
+  {
+    "name": "Jungle Joyride Day Act 3",
+    "type": "toggle",
+    "img": "images/stages/JJD.png",
+    "codes": "JJD3"
+  },
+  {
+    "name": "Jungle Joyride Night Act 1",
+    "type": "toggle",
+    "img": "images/stages/JJN.png",
+    "codes": "JJN1"
+  },
+  {
+    "name": "Jungle Joyride Night Act 2",
+    "type": "toggle",
+    "img": "images/stages/JJN.png",
+    "codes": "JJN2"
+  },
+  {
+    "name": "Egg Lancer",
+    "type": "toggle",
+    "img": "images/stages/JJD.png",
+    "codes": "JJB"
+  },
+  {
+    "name": "Eggmanland",
+    "type": "toggle",
+    "img": "images/stages/EGGB.png",
+    "codes": "EGGB"
+  },
+  {
+    "name": "Egg Dragoon",
+    "type": "toggle",
+    "img": "images/stages/EGGN.png",
+    "codes": "EGGN"
+  },
+  {
+    "name": "Dark Gaia",
+    "type": "toggle",
+    "img": "images/stages/EGGD.png",
+    "codes": "EGGD"
+  },
+  {
+    "name": "Act Items",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Act Items - Off",
+          "inherit_codes": false,
+          "img": "images/settings/ActItemsOff.png",
+          "codes": "ActItems,ActItemsOff"
+      },
+      {
+        "name": "Act Items - On",
+        "inherit_codes": false,
+        "img": "images/settings/ActItemsOn.png",
+        "codes": "ActItems,ActItemsOn"
+      }
+    ]
+  },
+  {
+    "name": "Medal Items",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Medal Items - Medal Levels",
+          "inherit_codes": false,
+          "img": "images/settings/MedalItemsOff.png",
+          "codes": "MedalItems,MedalItemsOff"
+      },
+      {
+        "name": "Medal Items - Individual Medals",
+        "inherit_codes": false,
+        "img": "images/settings/MedalItemsOn.png",
+        "codes": "MedalItems,MedalItemsOn"
+      }
+    ]
+  },
+  {
+    "name": "Goal Stage",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Goal Stage - Dark Gaia",
+          "inherit_codes": false,
+          "img": "images/settings/GoalGaia.png",
+          "codes": "GoalLVL,GoalGaia"
+      },
+      {
+        "name": "Goal Stage - Egg Dragoon",
+        "inherit_codes": false,
+        "img": "images/settings/GoalDragoon.png",
+        "codes": "GoalLVL,GoalDragoon"
+      },
+      {
+        "name": "Goal Stage - Eggmanland",
+        "inherit_codes": false,
+        "img": "images/settings/GoalEggman.png",
+        "codes": "GoalLVL,GoalEggman"
+      }
+    ]
+  },
+  {
+    "name": "Medal Locations",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Medal Locations - Off",
+          "inherit_codes": false,
+          "img": "images/settings/MedalsOff.png",
+          "codes": "Medals,MedalsOff"
+      },
+      {
+        "name": "Medal Locations - On",
+        "inherit_codes": false,
+        "img": "images/settings/MedalsOn.png",
+        "codes": "Medals,MedalsOn"
+      }
+    ]
+  },
+  {
+    "name": "Media Locations",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Media Locations - Off",
+          "inherit_codes": false,
+          "img": "images/settings/MediaOff.png",
+          "codes": "Media,MediaOff"
+      },
+      {
+        "name": "Media Locations - On",
+        "inherit_codes": false,
+        "img": "images/settings/MediaOn.png",
+        "codes": "Media,MediaOn"
+      }
+    ]
+  },
+  {
+    "name": "Daytime Locations",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Daytime Locations - On",
+          "inherit_codes": false,
+          "img": "images/settings/DayOn.png",
+          "codes": "Day,DayOn"
+      },
+      {
+        "name": "Daytime Locations - Off",
+        "inherit_codes": false,
+        "img": "images/settings/DayOff.png",
+        "codes": "Day,DayOff"
+      }
+    ]
+  },
+  {
+    "name": "Nighttime Locations",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Nighttime Locations - On",
+          "inherit_codes": false,
+          "img": "images/settings/NightOn.png",
+          "codes": "Night,NightOn"
+      },
+      {
+        "name": "Nighttime Locations - Off",
+        "inherit_codes": false,
+        "img": "images/settings/NightOff.png",
+        "codes": "Night,NightOff"
+      }
+    ]
+  },
+  {
+    "name": "Shop Locations",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Shop Locations - On",
+          "inherit_codes": false,
+          "img": "images/settings/ShopsOn.png",
+          "codes": "Shops,ShopsOn"
+      },
+      {
+        "name": "Shop Locations - Off",
+        "inherit_codes": false,
+        "img": "images/settings/ShopsOff.png",
+        "codes": "Shops,ShopsOff"
+      }
+    ]
+  },
+  {
+    "name": "Mission Locations",
+    "type": "progressive",
+    "loop": false,
+    "allow_disabled": false,
+    "stages": [
+      {
+          "name": "Mission Locations - On",
+          "inherit_codes": false,
+          "img": "images/settings/MissionsOn.png",
+          "codes": "Missions,MissionsOn"
+      },
+      {
+        "name": "Mission Locations - Off",
+        "inherit_codes": false,
+        "img": "images/settings/MissionsOff.png",
+        "codes": "Missions,MissionsOff"
+      }
+    ]
+  },
+  {
+    "name": "ApoSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+    "img": "images/items/EggmanLand.png"
+      },
+      {
+    "img": "images/items/EggmanLandCur.png",
+          "codes": "ApoSh"
+      }
+    ]
+  },
+  {
+    "name": "MazSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "MazSh"
+      }
+    ]
+  },
+  {
+    "name": "SpaSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "SpaSh"
+      }
+    ]
+  },
+  {
+    "name": "HolSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "HolSh"
+      }
+    ]
+  },
+  {
+    "name": "ChuSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "ChuSh"
+      }
+    ]
+  },
+  {
+    "name": "ShaSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "ShaSh"
+      }
+    ]
+  },
+  {
+    "name": "EmpSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "EmpSh"
+      }
+    ]
+  },
+  {
+    "name": "AdaSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "AdaSh"
+      }
+    ]
+  },
+  {
+    "name": "EggSh",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+      },
+      {
+          "codes": "EggSh"
+      }
+    ]
+  },
+  {
+    "name": "ShopCount",
+    "type": "consumable",
+    "img": "images/items/em1.png",
+    "codes": "Shop",
+	  "max_quantity": 9
+  },
+  {
+    "name": "WID1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone0,Zone0LVL7"
+      }
+    ]
+  },
+  {
+    "name": "WID2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone1,Zone1LVL7"
+      }
+    ]
+  },
+  {
+    "name": "WID3 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone2,Zone2LVL7"
+      }
+    ]
+  },
+  {
+    "name": "WIN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone3,Zone3LVL7"
+      }
+    ]
+  },
+  {
+    "name": "WIN2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone4,Zone4LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SCD1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone5,Zone5LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SC2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone6,Zone6LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SCD3 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone7,Zone7LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SCN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone8,Zone8LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SCN2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone9,Zone9LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SCB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone10,Zone10LVL7"
+      }
+    ]
+  },
+  {
+    "name": "RRD1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone11,Zone11LVL7"
+      }
+    ]
+  },
+  {
+    "name": "RRD2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone12,Zone12LVL7"
+      }
+    ]
+  },
+  {
+    "name": "RRD3 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone13,Zone13LVL7"
+      }
+    ]
+  },
+  {
+    "name": "RRN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone14,Zone14LVL7"
+      }
+    ]
+  },
+  {
+    "name": "RRB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone15,Zone15LVL7"
+      }
+    ]
+  },
+  {
+    "name": "CED1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone16,Zone16LVL7"
+      }
+    ]
+  },
+  {
+    "name": "CED2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone17,Zone17LVL7"
+      }
+    ]
+  },
+  {
+    "name": "CEN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone18,Zone18LVL7"
+      }
+    ]
+  },
+  {
+    "name": "CEB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone19,Zone19LVL7"
+      }
+    ]
+  },
+  {
+    "name": "DRD1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone20,Zone20LVL7"
+      }
+    ]
+  },
+  {
+    "name": "DRD2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone21,Zone21LVL7"
+      }
+    ]
+  },
+  {
+    "name": "DRD3 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone22,Zone22LVL7"
+      }
+    ]
+  },
+  {
+    "name": "DRN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone23,Zone23LVL7"
+      }
+    ]
+  },
+  {
+    "name": "DRN2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone24,Zone24LVL7"
+      }
+    ]
+  },
+  {
+    "name": "DRB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone25,Zone25LVL7"
+      }
+    ]
+  },
+  {
+    "name": "ASD1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone26,Zone26LVL7"
+      }
+    ]
+  },
+  {
+    "name": "ASD2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone27,Zone27LVL7"
+      }
+    ]
+  },
+  {
+    "name": "ASN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone28,Zone28LVL7"
+      }
+    ]
+  },
+  {
+    "name": "ASB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone29,Zone29LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SSD1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone30,Zone30LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SSD2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone31,Zone31LVL7"
+      }
+    ]
+  },
+  {
+    "name": "SSN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone32,Zone32LVL7"
+      }
+    ]
+  },
+  {
+    "name": "JJD1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone33,Zone33LVL7"
+      }
+    ]
+  },
+  {
+    "name": "JJD2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone34,Zone34LVL7"
+      }
+    ]
+  },
+  {
+    "name": "JJD3 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone35,Zone35LVL7"
+      }
+    ]
+  },
+  {
+    "name": "JJN1 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone36,Zone36LVL7"
+      }
+    ]
+  },
+  {
+    "name": "JJN2 Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone37,Zone37LVL7"
+      }
+    ]
+  },
+  {
+    "name": "JJB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone38,Zone38LVL7"
+      }
+    ]
+  },
+  {
+    "name": "EGGB Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone39,Zone39LVL7"
+      }
+    ]
+  },
+  {
+    "name": "EGGN Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone40,Zone40LVL7"
+      }
+    ]
+  },
+  {
+    "name": "EGGD Level",
+    "type": "progressive",
+    "loop": false,
+    "stages": [
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL1"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL2"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL3"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL4"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL5"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL6"
+      },
+      {
+          "inherit_codes": false,
+          "codes": "Zone41,Zone41LVL7"
+      }
+    ]
+  },
+  {
+    "name": "ApoCur",
+    "type": "toggle",
+    "codes": "ApoCur"
+  },
+  {
+    "name": "MazCur",
+    "type": "toggle",
+    "codes": "MazCur"
+  },
+  {
+    "name": "SpaCur",
+    "type": "toggle",
+    "codes": "SpaCur"
+  },
+  {
+    "name": "HolCur",
+    "type": "toggle",
+    "codes": "HolCur"
+  },
+  {
+    "name": "ChuCur",
+    "type": "toggle",
+    "codes": "ChuCur"
+  },
+  {
+    "name": "ShaCur",
+    "type": "toggle",
+    "codes": "ShaCur"
+  },
+  {
+    "name": "EmpCur",
+    "type": "toggle",
+    "codes": "EmpCur"
+  },
+  {
+    "name": "AdaCur",
+    "type": "toggle",
+    "codes": "AdaCur"
+  }
+]

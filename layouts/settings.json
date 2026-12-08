@@ -1,0 +1,45 @@
+{
+  "settings_popup": {
+    "type": "group",
+    "margin": "0,0",
+    "header": "Archipelago Settings",
+    "background": "#001400",
+    "content": [
+      {
+        "type": "itemgrid",
+        "item_margin": "0, 0",
+        "h_alignment": "left",
+        "item_size": "494, 44",
+        "rows": [
+          [
+            "GoalLVL"
+          ],
+          [
+            "ActItems"
+          ],
+          [
+            "Day"
+          ],
+          [
+            "Night"
+          ],
+          [
+            "MedalItems"
+          ],
+          [
+            "Shops"
+          ],
+          [
+            "Missions"
+          ],
+          [
+            "Medals"
+          ],
+          [
+            "Media"
+          ]
+        ]
+      }
+    ]
+  }
+}

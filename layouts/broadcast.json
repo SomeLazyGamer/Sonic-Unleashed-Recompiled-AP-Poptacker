@@ -1,0 +1,43 @@
+{
+  "tracker_broadcast": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "layout",
+            "key": "broadcast_items_grid"
+          },
+          {
+            "type": "layout",
+            "key": "broadcast_shoes_grid"
+          },
+          {
+            "type": "layout",
+            "key": "broadcast_emerald_grid"
+          },
+          {
+            "type": "layout",
+            "key": "broadcast_medals_grid"
+          }
+        ]
+      },
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "layout",
+            "key": "broadcast_stage_grid"
+          }
+        ]
+      }
+    ]
+  }
+}
