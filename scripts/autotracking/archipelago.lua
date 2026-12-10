@@ -109,7 +109,7 @@ end
 ScriptHost:AddWatchForCode("Chu1Cur", "ChuCur", ChuCur)
 function ShaCur()
     if Tracker:FindObjectForCode("ShaCur").Active then
-        Tracker:FindObjectForCode("@@Shamar Day Entrance Field/Arid Sands Day Act 1/Completion").AvailableChestCount = Tracker:FindObjectForCode("@Shamar Day Entrance Field/Arid Sands Day Act 1/Completion").AvailableChestCount - 1
+        Tracker:FindObjectForCode("@Shamar Day Entrance Field/Arid Sands Day Act 1/Completion").AvailableChestCount = Tracker:FindObjectForCode("@Shamar Day Entrance Field/Arid Sands Day Act 1/Completion").AvailableChestCount - 1
     elseif Tracker:FindObjectForCode("ShaCur").Active == false then
         Tracker:FindObjectForCode("@Shamar Day Entrance Field/Arid Sands Day Act 1/Completion").AvailableChestCount = Tracker:FindObjectForCode("@Shamar Day Entrance Field/Arid Sands Day Act 1/Completion").AvailableChestCount + 1
     end
