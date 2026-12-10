@@ -1,6 +1,12 @@
 {
 	"versions": [
 		{
+			"package_version": "1.0.1",
+			"download_url": "https://github.com/SomeLazyGamer/Sonic-Unleashed-Recompiled-AP-Poptacker/releases/download/1.0.1/SonicUnleashed_Tracker_SLG_1.0.1.zip",
+			"sha256": "5fe2241492077b01702ad1a709be6ca99d422d747e4411fb5809a39812e36933",
+			"changelog": ["silly day 1 fixes"]
+		},
+		{
 			"package_version": "1.0.0",
 			"download_url": "https://github.com/SomeLazyGamer/Sonic-Unleashed-Recompiled-AP-Poptacker/releases/download/1.0.0/SonicUnleashed_Tracker_SLG_1.0.0.zip",
 			"sha256": "fd446bb3a2c3418a07668e2db14e961466c9a3dade38a883071ad6fb917450a3",
